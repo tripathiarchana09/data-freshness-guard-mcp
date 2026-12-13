@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "freshness-guard": {
+      "type": "stdio",
+      "command": "${workspaceFolder}\\.venv\\Scripts\\freshness-guard-mcp.exe",
+      "cwd": "${workspaceFolder}"
+    }
+  }
+}
